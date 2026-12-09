@@ -1,3 +1,19 @@
+<!-- repository-guide:start -->
+**tapflow**
+
+[English](https://github.com/remorser58/tapflow/blob/main/README.en.md) · [日本語](https://github.com/remorser58/tapflow/blob/main/README.ja.md) · [한국어](https://github.com/remorser58/tapflow/blob/main/README.ko.md) · [简体中文](https://github.com/remorser58/tapflow/blob/main/README.zh-CN.md)
+
+tapflow gives a team browser access to iOS simulators and Android emulators running on its own Macs, using a self-hosted relay and dashboard for manual mobile QA.
+
+**日本語:** tapflow は、自分たちの Mac 上で動く iOS シミュレーターと Android エミュレーターを、チームがブラウザーから使えるようにするセルフホスト型のモバイル QA ツールです。
+
+**한국어:** tapflow는 팀이 보유한 Mac의 iOS 시뮬레이터와 Android 에뮬레이터를 브라우저에서 사용할 수 있게 하는 자체 호스팅 모바일 QA 도구입니다.
+
+**简体中文:** tapflow 是自托管的移动 QA 工具，让团队通过浏览器访问自有 Mac 上运行的 iOS 模拟器与 Android 模拟器。
+
+This is [remorser58/tapflow](https://github.com/remorser58/tapflow), a public fork of [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow). Upstream credits, release links and licensing remain in the original documentation below.
+<!-- repository-guide:end -->
+
 <div align="center">
   <img src="docs/public/readme-hero.jpg" alt="tapflow — Quality for everyone." />
 
